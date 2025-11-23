@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+
+# Project Specific
+credentials.json
+token.json
+client_secret*.json
+
+# OS
+.DS_Store
+Thumbs.db
